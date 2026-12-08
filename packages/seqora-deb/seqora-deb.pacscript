@@ -1,0 +1,10 @@
+pkgname="seqora-deb"
+gives="seqora"
+pkgver="0.6.5"
+pkgdesc="Database client for PostgreSQL, MySQL, MariaDB, SQLite and SQL Server"
+url='https://seqora.dev/'
+arch=('amd64')
+license=('custom:proprietary')
+source=("https://releases.seqora.dev/releases/${pkgver}/downloads/Seqora_${pkgver}_amd64.deb")
+sha256sums=("915ce17b6bb532e8cad930aec2a44813c1c228189411eabba57a726460357b2f")
+maintainer=("Ayushman Gupta <hello@seqora.dev>")
